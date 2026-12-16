@@ -178,17 +178,6 @@
     .earlier span { color: var(--muted); font-size: 14px; }
 
     /* Credentials */
-    .creds { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 40px; list-style: none; margin: 0; padding: 0; }
-    .creds li { padding: 18px 0; border-top: 1px solid var(--line); }
-    .creds b { display: block; font-weight: 600; color: var(--ink); }
-    .creds span { color: var(--muted); font-size: 15px; }
-    details { margin-top: 24px; }
-    summary { cursor: pointer; font-weight: 600; font-size: 15px; color: var(--accent-ink); list-style: none; }
-    summary::-webkit-details-marker { display: none; }
-    summary::after { content: " +"; }
-    details[open] summary::after { content: " −"; }
-    details ul { columns: 2; column-gap: 40px; padding-left: 18px; margin: 16px 0 0; color: #36424e; font-size: 15px; }
-    details li { margin-bottom: 6px; break-inside: avoid; }
 
     /* Perspectives */
     .posts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
@@ -234,8 +223,7 @@
       .wrap { padding: 0 20px; }
       .stats li { padding: 20px; }
       .stats strong { font-size: 28px; }
-      .creds, .personal, .earlier, .posts { grid-template-columns: 1fr; }
-      details ul { columns: 1; }
+      .personal, .earlier, .posts { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -253,8 +241,7 @@
       .stats { margin-top: 0; }
       .stats ul { box-shadow: none; }
       section.block { padding-top: 28px; }
-      .pillar, .role, .creds li { break-inside: avoid; }
-      details ul { display: block; }
+      .pillar, .role { break-inside: avoid; }
     }
   </style>
 </head>
@@ -268,7 +255,6 @@
         <li><a href="#expertise">Expertise</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#perspectives">Perspectives</a></li>
-        <li><a href="#credentials">Credentials</a></li>
       </ul>
     </div>
   </nav>
@@ -315,13 +301,14 @@
           </p>
           <p>
             Magnus co-founded Basalt in 2009 and is today its Chief Product Officer, responsible for
-            the company's product portfolio. That includes Craton, a complete, air-gapped IT platform for
+            the company's product portfolio. Basalt has been part of the Omegapoint group since 2022. That includes Craton, a complete, air-gapped IT platform for
             handling classified information up to the Swedish level HEMLIG (Secret), and Basalt's work on
             using AI safely in security-sensitive environments.
           </p>
           <p>
-            Before moving into product leadership he led development at Basalt, and for many years he served
-            as the company's chairman and as an IT security architect in the Swedish defence sector. That work
+            Before moving into product leadership he led development at Basalt. He chaired its board from
+            the founding, stayed on as a board member, and stepped down after the sale to Omegapoint
+            to focus entirely on product. Earlier at Basalt he worked as an IT security architect in the Swedish defence sector. That work
             included the IT security architecture for the Swedish Defence Materiel Administration (FMV).
             Earlier he founded and ran Advisec, a specialist consultancy.
           </p>
@@ -382,11 +369,13 @@
           </li>
           <li class="role">
             <div class="when">From 2009</div>
-            <h3>Co-founder &amp; Chairman of the Board</h3>
+            <h3>Co-founder · Chairman, later Board Member</h3>
             <p class="org"><a href="https://www.basalt.se" target="_blank" rel="noopener">Basalt AB</a></p>
             <p>
-              Founded Basalt in 2009 with three partners and chaired the board as the company grew.
-              Led strategic planning and the board's processes, with a focus on growth and cash flow.
+              Founded Basalt in 2009 with three partners and chaired the board as the company grew,
+              leading strategic planning and the board's processes with a focus on growth and cash flow.
+              Continued as a board member, and stepped down after Omegapoint acquired Basalt in 2022
+              to focus entirely on his operational role.
             </p>
           </li>
           <li class="role">
@@ -437,35 +426,6 @@
             <p>How AI can be used in security-sensitive environments: as a controlled component, with results validated before use and information flows strictly limited.</p>
             <span class="go">Read on basalt.se →</span>
           </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="block" id="credentials">
-      <div class="wrap section-head">
-        <h2>Credentials</h2>
-        <div>
-          <ul class="creds">
-            <li><b>Totalförsvarets Tekniska Skola, Swedish Defence</b><span>Cryptosystem training: MGEI, MGB and crypto system administration · 2007–2010</span></li>
-            <li><b>Black Hat, Las Vegas</b><span>Red Team Training and Black Hat Briefings · 2013</span></li>
-            <li><b>Certified ScrumMaster</b><span>Citerus, trained by Ken Schwaber · 2008</span></li>
-            <li><b>Stockholm University</b><span>Business Administration, Stockholm Business School; Mathematics</span></li>
-          </ul>
-          <details>
-            <summary>Further training &amp; education</summary>
-            <ul>
-              <li>Microsoft Ignite, Chicago 2015</li>
-              <li>Microsoft IT Forum, Barcelona 2005, 2006, 2008</li>
-              <li>Microsoft IT Forum, Copenhagen 2002–2004</li>
-              <li>Active Directory Security, 2004</li>
-              <li>C# Development, Jönsson &amp; Lepp, 2002</li>
-              <li>Project Management, Learning Tree, 1997</li>
-              <li>Strategic Presentations, Dale Carnegie, 1997</li>
-              <li>Customer Services, Mercuri, 1995</li>
-              <li>Upplands-Bro Gymnasium, Natural Sciences, 1991–1994</li>
-              <li>Mount Mansfield Union High School, Vermont, senior year, 1992–1993</li>
-            </ul>
-          </details>
         </div>
       </div>
     </section>
