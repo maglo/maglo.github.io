@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Magnus Lööf</title>
-  <meta name="description" content="Magnus Lööf — technology leader, IT security architect and co-founder & Chairman of the Board of Basalt AB.">
-  <meta property="og:title" content="Magnus Lööf — Technology leader">
-  <meta property="og:description" content="Co-founder & Chairman of Basalt AB. Security architecture for high-assurance systems.">
+  <meta name="description" content="Magnus Lööf — Chief Product Officer and co-founder of Basalt AB. Product leadership for secure, air-gapped systems for classified information, including the Craton platform.">
+  <meta property="og:title" content="Magnus Lööf — Chief Product Officer, Basalt AB">
+  <meta property="og:description" content="Co-founder and CPO of Basalt AB. Secure systems for classified information, built for the real threat.">
   <meta property="og:image" content="https://magnusloof.se/malo.jpg">
   <meta property="og:url" content="https://magnusloof.se/">
   <meta name="theme-color" content="#0e1a24">
@@ -19,7 +19,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Magnus Lööf",
-    "jobTitle": "Chairman of the Board and IT Security Architect",
+    "jobTitle": "Chief Product Officer",
     "worksFor": {"@type": "Organization", "name": "Basalt AB", "url": "https://www.basalt.se"},
     "url": "https://magnusloof.se/",
     "image": "https://magnusloof.se/malo.jpg",
@@ -190,6 +190,18 @@
     details ul { columns: 2; column-gap: 40px; padding-left: 18px; margin: 16px 0 0; color: #36424e; font-size: 15px; }
     details li { margin-bottom: 6px; break-inside: avoid; }
 
+    /* Perspectives */
+    .posts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .post {
+      display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 26px 28px; transition: border-color .15s, transform .15s;
+    }
+    .post:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .post .kind { font-size: 12px; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase; color: var(--accent-ink); }
+    .post h3 { font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.3; margin: 8px 0 8px; color: var(--ink); }
+    .post p { margin: 0; font-size: 15px; color: var(--muted); }
+    .post .go { display: inline-block; margin-top: 14px; font-size: 14px; font-weight: 600; color: var(--accent-ink); }
+
     /* Personal */
     .personal { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
     .personal h3 { font-size: 15px; font-weight: 600; margin: 0 0 10px; color: var(--ink); }
@@ -222,7 +234,7 @@
       .wrap { padding: 0 20px; }
       .stats li { padding: 20px; }
       .stats strong { font-size: 28px; }
-      .creds, .personal, .earlier { grid-template-columns: 1fr; }
+      .creds, .personal, .earlier, .posts { grid-template-columns: 1fr; }
       details ul { columns: 1; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -255,6 +267,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#expertise">Expertise</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#perspectives">Perspectives</a></li>
         <li><a href="#credentials">Credentials</a></li>
       </ul>
     </div>
@@ -263,11 +276,12 @@
   <header class="hero" id="top">
     <div class="wrap">
       <div>
-        <p class="eyebrow">Technology leader · Security architect</p>
+        <p class="eyebrow">Chief Product Officer · Basalt AB</p>
         <h1>Magnus Lööf</h1>
         <p class="lede">
-          Co-founder and Chairman of the Board of Basalt AB. Building organisations and
-          high-assurance systems with security designed in from the start.
+          Co-founder and Chief Product Officer of Basalt, leading the products that let
+          government agencies and organisations of strategic importance handle classified
+          information securely, including the air-gapped Craton platform.
         </p>
         <div class="actions">
           <a class="btn btn-primary" href="https://www.linkedin.com/in/magnusloof/" target="_blank" rel="noopener">
@@ -284,9 +298,9 @@
   <main>
     <div class="wrap stats" aria-label="Highlights">
       <ul>
-        <li><strong>2009</strong><span>Co-founded Basalt AB</span></li>
-        <li><strong>~70</strong><span>Employees at Basalt</span></li>
-        <li><strong>~80 MSEK</strong><span>Annual turnover</span></li>
+        <li><strong>CPO</strong><span>Basalt AB</span></li>
+        <li><strong>2009</strong><span>Co-founded Basalt</span></li>
+        <li><strong>HEMLIG</strong><span>Craton is built for classified data up to Secret</span></li>
         <li><strong>30+ yrs</strong><span>In technology</span></li>
       </ul>
     </div>
@@ -296,18 +310,24 @@
         <h2>About</h2>
         <div class="prose">
           <p class="statement">
-            An entrepreneur and technologist who turns technology into business value,
-            with a lasting focus on how to build systems with assured, high IT security.
+            A product leader and security architect who turns hard security requirements
+            into products that organisations can actually use.
           </p>
           <p>
-            Magnus has co-founded and led two technology companies. As Chairman of Basalt AB
-            he leads strategic planning and board work, with a focus on sustainable growth and cash flow.
-            As a security architect he has been technical lead for high-assurance work in the Swedish defence sector,
-            including the IT security architecture for the Swedish Defence Materiel Administration (FMV).
+            Magnus co-founded Basalt in 2009 and is today its Chief Product Officer, responsible for
+            the company's product portfolio. That includes Craton, a complete, air-gapped IT platform for
+            handling classified information up to the Swedish level HEMLIG (Secret), and Basalt's work on
+            using AI safely in security-sensitive environments.
           </p>
           <p>
-            Colleagues describe him as driven, focused and competent. He pays close attention to detail
-            and to how work actually gets done.
+            Before moving into product leadership he led development at Basalt, and for many years he served
+            as the company's chairman and as an IT security architect in the Swedish defence sector. That work
+            included the IT security architecture for the Swedish Defence Materiel Administration (FMV).
+            Earlier he founded and ran Advisec, a specialist consultancy.
+          </p>
+          <p>
+            His conviction: in secure systems, convenience is not the same as safety.
+            Putting all your IT in one place makes it easier to manage, but it also makes a more attractive target.
           </p>
         </div>
       </div>
@@ -318,22 +338,22 @@
         <h2>Expertise</h2>
         <div class="pillars">
           <article class="pillar">
-            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div>
-            <h3>Leadership &amp; governance</h3>
-            <p>Board leadership, strategic planning and building a specialist company from founding to scale.</p>
-            <ul class="tags"><li>Board work</li><li>Strategy</li><li>Growth</li><li>Entrepreneurship</li></ul>
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg></div>
+            <h3>Product leadership</h3>
+            <p>Product strategy, delivery and lifecycle care for secure platforms, from roadmap to operations at the customer's site.</p>
+            <ul class="tags"><li>Product strategy</li><li>Roadmaps</li><li>Delivery &amp; care</li><li>Co-founder</li></ul>
           </article>
           <article class="pillar">
             <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
-            <h3>Security architecture</h3>
-            <p>High-assurance systems for defence and government, cryptosystems, and security from design through operations.</p>
-            <ul class="tags"><li>Defence</li><li>Cryptography</li><li>Red teaming</li><li>Monitoring &amp; IDS</li></ul>
+            <h3>Classified &amp; air-gapped systems</h3>
+            <p>Systems for classified information, designed for isolated operation and run by the organisation's own staff.</p>
+            <ul class="tags"><li>Security protection</li><li>Air-gapped</li><li>Defence</li><li>Cryptography</li></ul>
           </article>
           <article class="pillar">
-            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a3.5 3.5 0 0 1-.5 8.5H7z"/></svg></div>
-            <h3>Cloud &amp; engineering</h3>
-            <p>Secure private and hybrid cloud platforms, with DevOps, test-driven infrastructure and quality built in.</p>
-            <ul class="tags"><li>OpenStack</li><li>Hybrid cloud</li><li>DevOps</li><li>Scrum</li><li>Python</li></ul>
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div>
+            <h3>Secure-by-design &amp; AI</h3>
+            <p>Bringing AI into security-sensitive environments as a controlled component, with validated results and tightly limited information flows.</p>
+            <ul class="tags"><li>Secure by design</li><li>AI governance</li><li>DevOps</li><li>Quality</li></ul>
           </article>
         </div>
       </div>
@@ -344,26 +364,38 @@
         <h2>Experience</h2>
         <ol class="timeline">
           <li class="role current">
-            <div class="when">2009 — Present</div>
+            <div class="when">Present</div>
+            <h3>Chief Product Officer</h3>
+            <p class="org"><a href="https://www.basalt.se" target="_blank" rel="noopener">Basalt AB</a></p>
+            <p>
+              Leads Basalt's products for organisations that handle classified information,
+              including the Craton platform and the company's work on AI for security protection.
+            </p>
+          </li>
+          <li class="role">
+            <div class="when">Previously</div>
+            <h3>Director of Development · Head of Product Delivery &amp; Care</h3>
+            <p class="org"><a href="https://www.basalt.se" target="_blank" rel="noopener">Basalt AB</a></p>
+            <p>
+              Led Basalt's development organisation and the development, delivery and lifecycle care of Craton.
+            </p>
+          </li>
+          <li class="role">
+            <div class="when">From 2009</div>
             <h3>Co-founder &amp; Chairman of the Board</h3>
             <p class="org"><a href="https://www.basalt.se" target="_blank" rel="noopener">Basalt AB</a></p>
             <p>
-              Founded Basalt in 2009 with three partners and has chaired the board since.
-              During his tenure Basalt has grown to about 70 employees and around 80 MSEK in annual turnover.
-              His attention to detail and to work processes produced an efficient, successful strategic planning process.
+              Founded Basalt in 2009 with three partners and chaired the board as the company grew.
+              Led strategic planning and the board's processes, with a focus on growth and cash flow.
             </p>
-            <ul>
-              <li>Leads strategic planning and runs the board's processes</li>
-              <li>Focuses the company on growth and cash flow</li>
-            </ul>
           </li>
-          <li class="role current">
-            <div class="when">2009 — Present</div>
+          <li class="role">
+            <div class="when">From 2009</div>
             <h3>IT Security Architect</h3>
             <p class="org"><a href="https://www.basalt.se" target="_blank" rel="noopener">Basalt AB</a></p>
             <ul>
               <li>Technical lead for the research project BEANS, a highly secure on-premise cloud platform</li>
-              <li>Develops and maintains the IT security architecture for the Swedish Defence Materiel Administration</li>
+              <li>Developed and maintained the IT security architecture for the Swedish Defence Materiel Administration</li>
               <li>Technical lead for a programme with more than 50 participants</li>
             </ul>
           </li>
@@ -375,11 +407,6 @@
               Founded Advisec and, with a partner, grew it into a specialist firm for e-mail, directory,
               identity and operations management services.
             </p>
-            <ul>
-              <li>Enterprise e-mail for large organisations in international settings</li>
-              <li>Instructor and trainer in Microsoft technologies</li>
-              <li>Java development</li>
-            </ul>
           </li>
           <li class="role">
             <div class="when">1995 — 2000</div>
@@ -391,6 +418,26 @@
             </div>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <section class="block" id="perspectives">
+      <div class="wrap section-head">
+        <h2>Perspectives</h2>
+        <div class="posts">
+          <a class="post" href="https://www.basalt.se/news/vad-kan-vi-lara-oss-av-efter-intranget-i-us-air-force-systemet/" target="_blank" rel="noopener">
+            <span class="kind">Article · Basalt · in Swedish</span>
+            <h3>Two lessons for security-sensitive organisations after the US Air Force intrusion</h3>
+            <p>Why consolidating IT in one place makes it a more attractive target, and why classified systems belong on your own premises, off the internet, run by your own people.</p>
+            <span class="go">Read on basalt.se →</span>
+          </a>
+          <a class="post" href="https://www.basalt.se/vara-erbjudanden/ai-for-sakerhetsskydd/" target="_blank" rel="noopener">
+            <span class="kind">Basalt · in Swedish</span>
+            <h3>AI for security protection</h3>
+            <p>How AI can be used in security-sensitive environments: as a controlled component, with results validated before use and information flows strictly limited.</p>
+            <span class="go">Read on basalt.se →</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -450,7 +497,7 @@
 
   <footer class="contact">
     <div class="wrap">
-      <h2>Interested in board work, security architecture or building something together?</h2>
+      <h2>Working with classified information, or thinking about secure AI? Let’s talk.</h2>
       <a class="btn btn-primary" href="https://www.linkedin.com/in/magnusloof/" target="_blank" rel="noopener">Get in touch</a>
       <small>© <span id="y">2026</span> Magnus Lööf · magnusloof.se</small>
     </div>
