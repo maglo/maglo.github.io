@@ -7,7 +7,7 @@
   <meta name="description" content="Magnus Lööf — Chief Product Officer and co-founder of Basalt AB. Product leadership for secure, air-gapped systems for classified information, including the Craton platform.">
   <meta property="og:title" content="Magnus Lööf — Chief Product Officer, Basalt AB">
   <meta property="og:description" content="Co-founder and CPO of Basalt AB. Secure systems for classified information, built for the real threat.">
-  <meta property="og:image" content="https://magnusloof.se/malo.jpg">
+  <meta property="og:image" content="https://magnusloof.se/img/og.jpg">
   <meta property="og:url" content="https://magnusloof.se/">
   <meta name="theme-color" content="#0e1a24">
   <link rel="canonical" href="https://magnusloof.se/">
@@ -22,7 +22,7 @@
     "jobTitle": "Chief Product Officer",
     "worksFor": [{"@type": "Organization", "name": "Basalt AB", "url": "https://www.basalt.se"}, {"@type": "Organization", "name": "Omegapoint", "url": "https://www.omegapoint.se"}],
     "url": "https://magnusloof.se/",
-    "image": "https://magnusloof.se/malo.jpg",
+    "image": "https://magnusloof.se/img/portrait.jpg",
     "sameAs": ["https://www.linkedin.com/in/magnusloof/"]
   }
   </script>
@@ -104,7 +104,7 @@
     .btn-ghost { border: 1px solid rgba(255,255,255,.28); color: #fff; }
     .btn-ghost:hover { border-color: #fff; transform: translateY(-1px); }
     .portrait {
-      width: 220px; height: 220px; border-radius: 50%; object-fit: cover;
+      width: 260px; height: 260px; border-radius: 50%; object-fit: cover;
       border: 1px solid rgba(255,255,255,.15);
       box-shadow: 0 0 0 10px rgba(255,255,255,.03), 0 30px 60px rgba(0,0,0,.35);
     }
@@ -179,6 +179,15 @@
 
     /* Credentials */
 
+    /* Stage banner */
+    .stage { position: relative; margin-top: 110px; min-height: clamp(380px, 44vw, 600px); background: #000; color: #fff; overflow: hidden; display: flex; align-items: center; }
+    .stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 75% 12%; }
+    .stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,.55) 40%, rgba(0,0,0,0) 65%); }
+    .stage .wrap { position: relative; z-index: 1; width: 100%; }
+    .stage p.eyebrow { margin-bottom: 14px; color: var(--accent); font-size: 13px; }
+    .stage h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 4vw, 48px); line-height: 1.15; letter-spacing: -.6px; margin: 0 0 16px; max-width: 520px; }
+    .stage p { margin: 0; max-width: 440px; color: rgba(255,255,255,.75); font-size: 17px; }
+
     /* Perspectives */
     .posts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
     .post {
@@ -217,6 +226,10 @@
       .earlier { grid-template-columns: 1fr 1fr; }
       .nav ul { display: none; }
       section.block { padding-top: 72px; }
+      .stage { margin-top: 80px; min-height: 0; flex-direction: column; align-items: stretch; }
+      .stage img { position: static; height: 340px; object-position: 50% 30%; }
+      .stage::after { display: none; }
+      .stage .wrap { padding-top: 28px; padding-bottom: 40px; }
     }
     @media (max-width: 560px) {
       body { font-size: 16px; }
@@ -234,7 +247,7 @@
     @media print {
       @page { size: A4; margin: 16mm; }
       body { background: #fff; font-size: 11pt; }
-      .nav, .actions, .contact { display: none; }
+      .nav, .actions, .contact, .stage { display: none; }
       .hero { background: none; color: var(--ink); padding: 0 0 16px; }
       .hero .lede { color: var(--text); }
       .portrait { width: 96px; height: 96px; box-shadow: none; }
@@ -277,7 +290,7 @@
           <a class="btn btn-ghost" href="#experience">View experience</a>
         </div>
       </div>
-      <img class="portrait" src="malo.jpg" alt="Portrait of Magnus Lööf" width="220" height="220">
+      <img class="portrait" src="img/portrait.jpg" alt="Portrait of Magnus Lööf" width="260" height="260">
     </div>
   </header>
 
@@ -419,6 +432,18 @@
             </div>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <section class="stage" aria-label="Speaking">
+      <picture>
+        <source media="(max-width: 900px)" srcset="img/stage-mobile.jpg">
+        <img src="img/stage.jpg" alt="Magnus Lööf speaking on stage" loading="lazy" width="2000" height="1334">
+      </picture>
+      <div class="wrap">
+        <p class="eyebrow">Speaking</p>
+        <h2>Secure systems, built for the real threat.</h2>
+        <p>Magnus speaks on secure-by-design, handling classified information and using AI safely in security-sensitive environments.</p>
       </div>
     </section>
 
