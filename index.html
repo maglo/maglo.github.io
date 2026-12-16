@@ -1,758 +1,460 @@
 <!doctype html>
-<html>
-	<head>
-	<script src="google_analytics.js"></script>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, user-scalable=no, minimal-ui">
-	<title>Magnus Lööf</title>
-	<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
-	<style>
-		/* Utils */
-/*----- Colors -----*/
-/*----- Fonts -----*/
-/*----- Dimensions and sizes -----*/
-/* Base */
-@font-face {
-  font-family: 'Josefin Sans';
-  font-style: normal;
-  font-weight: 300;
-  src: local('Josefin Sans Light'), local('JosefinSans-Light'), url(https://fonts.gstatic.com/s/josefinsans/v9/C6HYlRF50SGJq1XyXj04zwV_pQ1T3xN3K1c3sB361us.ttf) format('truetype');
-}
-@font-face {
-  font-family: 'Josefin Sans';
-  font-style: normal;
-  font-weight: 700;
-  src: local('Josefin Sans Bold'), local('JosefinSans-Bold'), url(https://fonts.gstatic.com/s/josefinsans/v9/C6HYlRF50SGJq1XyXj04z306qf9KHRHwsVx7iw5MXmY.ttf) format('truetype');
-}
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 300;
-  src: local('Lato Light'), local('Lato-Light'), url(https://fonts.gstatic.com/s/lato/v11/nj47mAZe0mYUIySgfn0wpQ.ttf) format('truetype');
-}
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 400;
-  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v11/v0SdcGFAl2aezM9Vq_aFTQ.ttf) format('truetype');
-}
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 700;
-  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v11/DvlFBScY1r-FMtZSYIYoYw.ttf) format('truetype');
-}
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 300;
-  src: local('Lato Light Italic'), local('Lato-LightItalic'), url(https://fonts.gstatic.com/s/lato/v11/2HG_tEPiQ4Z6795cGfdivKCWcynf_cDxXwCLxiixG1c.ttf) format('truetype');
-}
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 400;
-  src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v11/LqowQDslGv4DmUBAfWa2Vw.ttf) format('truetype');
-}
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 700;
-  src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v11/HkF_qI1x_noxlxhrhMQYEKCWcynf_cDxXwCLxiixG1c.ttf) format('truetype');
-}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magnus Lööf</title>
+  <meta name="description" content="Magnus Lööf — technology leader, IT security architect and co-founder & Chairman of the Board of Basalt AB.">
+  <meta property="og:title" content="Magnus Lööf — Technology leader">
+  <meta property="og:description" content="Co-founder & Chairman of Basalt AB. Security architecture for high-assurance systems.">
+  <meta property="og:image" content="https://magnusloof.se/malo.jpg">
+  <meta property="og:url" content="https://magnusloof.se/">
+  <meta name="theme-color" content="#0e1a24">
+  <link rel="canonical" href="https://magnusloof.se/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Magnus Lööf",
+    "jobTitle": "Chairman of the Board and IT Security Architect",
+    "worksFor": {"@type": "Organization", "name": "Basalt AB", "url": "https://www.basalt.se"},
+    "url": "https://magnusloof.se/",
+    "image": "https://magnusloof.se/malo.jpg",
+    "sameAs": ["https://www.linkedin.com/in/magnusloof/"]
+  }
+  </script>
+  <style>
+    :root {
+      --ink: #0e1a24;
+      --ink-2: #16273a;
+      --paper: #f6f4ef;
+      --card: #ffffff;
+      --text: #1c2630;
+      --muted: #5d6873;
+      --line: #e3dfd6;
+      --accent: #b0894f;
+      --accent-ink: #8a6a3a;
+      --serif: "Fraunces", Georgia, "Times New Roman", serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --max: 1080px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--paper);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: inherit; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
 
-body {
-  font-family: "Lato", Helvetica, Arial, sans-serif;
-  font-weight: 400;
-  background: #f8f8f8;
-  margin: 50px 0 100px;
-  letter-spacing: .3px;
-  color: #39424B; }
+    /* ---------- Navigation ---------- */
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(14, 26, 36, .86);
+      backdrop-filter: saturate(140%) blur(10px);
+      -webkit-backdrop-filter: saturate(140%) blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .nav .mark { font-family: var(--serif); font-weight: 600; color: #fff; text-decoration: none; letter-spacing: .2px; }
+    .nav ul { list-style: none; display: flex; gap: 28px; margin: 0; padding: 0; }
+    .nav ul a { color: rgba(255,255,255,.72); text-decoration: none; font-size: 14px; font-weight: 500; transition: color .15s; }
+    .nav ul a:hover { color: #fff; }
 
-h1, h2, h3, h4, h5, h6 {
-  text-transform: uppercase;
-  margin: 0; }
+    /* ---------- Hero ---------- */
+    .hero {
+      background:
+        radial-gradient(1200px 500px at 85% -10%, rgba(176,137,79,.18), transparent 60%),
+        linear-gradient(180deg, var(--ink) 0%, var(--ink-2) 100%);
+      color: #fff;
+      padding: 96px 0 104px;
+    }
+    .hero .wrap { display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: center; }
+    .eyebrow {
+      font-size: 13px; font-weight: 600; letter-spacing: 2.4px; text-transform: uppercase;
+      color: var(--accent); margin: 0 0 18px;
+    }
+    .hero h1 {
+      font-family: var(--serif); font-weight: 400;
+      font-size: clamp(44px, 7vw, 76px); line-height: 1.02; letter-spacing: -1.5px;
+      margin: 0 0 22px;
+    }
+    .hero .lede {
+      font-size: clamp(18px, 2vw, 21px); line-height: 1.55; color: rgba(255,255,255,.78);
+      max-width: 620px; margin: 0 0 36px;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 13px 22px; border-radius: 999px; font-size: 15px; font-weight: 600;
+      text-decoration: none; transition: transform .15s, background .15s, border-color .15s;
+    }
+    .btn svg { width: 18px; height: 18px; fill: currentColor; }
+    .btn-primary { background: var(--accent); color: var(--ink); }
+    .btn-primary:hover { background: #c49b5e; transform: translateY(-1px); }
+    .btn-ghost { border: 1px solid rgba(255,255,255,.28); color: #fff; }
+    .btn-ghost:hover { border-color: #fff; transform: translateY(-1px); }
+    .portrait {
+      width: 220px; height: 220px; border-radius: 50%; object-fit: cover;
+      border: 1px solid rgba(255,255,255,.15);
+      box-shadow: 0 0 0 10px rgba(255,255,255,.03), 0 30px 60px rgba(0,0,0,.35);
+    }
 
-h1 {
-  font-family: "Josefin Sans", Helvetica, Arial, sans-serif;
-  font-weight: 700;
-  font-size: 40px;
-  letter-spacing: 1px; }
+    /* ---------- Stats strip ---------- */
+    .stats { margin-top: -52px; position: relative; }
+    .stats ul {
+      list-style: none; margin: 0; padding: 0;
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      box-shadow: 0 20px 40px rgba(14,26,36,.08);
+    }
+    .stats li { padding: 26px 28px; border-left: 1px solid var(--line); }
+    .stats li:first-child { border-left: 0; }
+    .stats strong { display: block; font-family: var(--serif); font-weight: 600; font-size: 34px; line-height: 1.1; color: var(--ink); }
+    .stats span { font-size: 14px; color: var(--muted); }
 
-h2 {
-  font-family: "Josefin Sans", Helvetica, Arial, sans-serif;
-  font-weight: 300;
-  font-size: 16px;
-  letter-spacing: .5px; }
+    /* ---------- Sections ---------- */
+    section.block { padding: 96px 0 0; }
+    section.block:last-of-type { padding-bottom: 110px; }
+    .section-head { display: grid; grid-template-columns: 240px 1fr; gap: 48px; }
+    .section-head h2 {
+      font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: 2.4px;
+      text-transform: uppercase; color: var(--accent-ink); margin: 6px 0 0;
+    }
+    .section-head h2::before {
+      content: ""; display: block; width: 32px; height: 2px; background: var(--accent); margin-bottom: 14px;
+    }
+    .statement {
+      font-family: var(--serif); font-weight: 400; font-size: clamp(24px, 2.8vw, 32px);
+      line-height: 1.35; letter-spacing: -.3px; margin: 0 0 22px; color: var(--ink);
+    }
+    .prose p { margin: 0 0 16px; color: #36424e; }
 
-h3 {
-  font-family: "Lato", Helvetica, Arial, sans-serif;
-  font-weight: 300;
-  font-size: 14px;
-  letter-spacing: .4px; }
-  h3.bold {
-    font-weight: 700; }
+    /* Pillars */
+    .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .pillar {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 28px;
+    }
+    .pillar .icon {
+      width: 40px; height: 40px; border-radius: 10px; background: var(--ink);
+      display: grid; place-items: center; margin-bottom: 18px;
+    }
+    .pillar .icon svg { width: 20px; height: 20px; stroke: var(--accent); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .pillar h3 { font-family: var(--serif); font-weight: 600; font-size: 21px; margin: 0 0 8px; color: var(--ink); }
+    .pillar p { margin: 0 0 14px; font-size: 15.5px; color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
+    .tags li { font-size: 12.5px; padding: 4px 10px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); color: #44505c; }
 
-h4 {
-  font-family: "Lato", Helvetica, Arial, sans-serif;
-  font-weight: 300;
-  font-size: 12px; }
-  h4.bold {
-    font-weight: 700; }
+    /* Timeline */
+    .timeline { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
+    .role { position: relative; padding: 0 0 44px 34px; }
+    .role:last-child { padding-bottom: 0; }
+    .role::before {
+      content: ""; position: absolute; left: -6px; top: 8px; width: 11px; height: 11px; border-radius: 50%;
+      background: var(--paper); border: 2px solid var(--accent);
+    }
+    .role.current::before { background: var(--accent); }
+    .role .when { font-size: 13px; font-weight: 600; letter-spacing: .6px; color: var(--muted); text-transform: uppercase; }
+    .role h3 { font-family: var(--serif); font-weight: 600; font-size: 23px; margin: 4px 0 2px; color: var(--ink); line-height: 1.25; }
+    .role .org { font-size: 15.5px; color: var(--muted); margin: 0 0 12px; }
+    .role .org a { color: var(--accent-ink); text-decoration: none; border-bottom: 1px solid rgba(176,137,79,.35); }
+    .role .org a:hover { border-color: var(--accent-ink); }
+    .role p { margin: 0 0 10px; color: #36424e; }
+    .role ul { margin: 0; padding-left: 18px; color: #36424e; }
+    .role ul li { margin-bottom: 4px; }
+    .role ul li::marker { color: var(--accent); }
+    .earlier { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 8px; }
+    .earlier div { font-size: 15px; }
+    .earlier b { display: block; font-weight: 600; color: var(--ink); }
+    .earlier span { color: var(--muted); font-size: 14px; }
 
-h5 {
-  font-family: "Lato", Helvetica, Arial, sans-serif;
-  font-weight: 300;
-  font-size: 11px; }
-  h5.italic {
-    font-style: italic; }
+    /* Credentials */
+    .creds { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 40px; list-style: none; margin: 0; padding: 0; }
+    .creds li { padding: 18px 0; border-top: 1px solid var(--line); }
+    .creds b { display: block; font-weight: 600; color: var(--ink); }
+    .creds span { color: var(--muted); font-size: 15px; }
+    details { margin-top: 24px; }
+    summary { cursor: pointer; font-weight: 600; font-size: 15px; color: var(--accent-ink); list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: " +"; }
+    details[open] summary::after { content: " −"; }
+    details ul { columns: 2; column-gap: 40px; padding-left: 18px; margin: 16px 0 0; color: #36424e; font-size: 15px; }
+    details li { margin-bottom: 6px; break-inside: avoid; }
 
-h6 {
-  font-family: "Lato", Helvetica, Arial, sans-serif;
-  font-weight: 400;
-  font-size: 10px; }
+    /* Personal */
+    .personal { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .personal h3 { font-size: 15px; font-weight: 600; margin: 0 0 10px; color: var(--ink); }
+    .langs { list-style: none; padding: 0; margin: 0; }
+    .langs li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; }
+    .langs li span { color: var(--muted); }
 
-a {
-  color: inherit;
-  text-decoration: inherit; }
-  a:hover {
-    color: #2895F1; }
-  a .fa-external-link {
-    font-size: 10px;
-    vertical-align: text-top; }
+    /* Footer / contact */
+    .contact { background: var(--ink); color: #fff; padding: 80px 0; }
+    .contact .wrap { display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; }
+    .contact h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 3.4vw, 40px); margin: 0; letter-spacing: -.5px; max-width: 620px; line-height: 1.2; }
+    .contact small { display: block; margin-top: 40px; color: rgba(255,255,255,.45); font-size: 13px; width: 100%; }
 
-p,
-li {
-  font-size: 11px; }
+    /* ---------- Responsive ---------- */
+    @media (max-width: 900px) {
+      .hero { padding: 64px 0 96px; }
+      .hero .wrap { grid-template-columns: 1fr; gap: 32px; }
+      .portrait { order: -1; width: 128px; height: 128px; }
+      .stats ul { grid-template-columns: repeat(2, 1fr); }
+      .stats li:nth-child(3) { border-left: 0; }
+      .stats li:nth-child(n+3) { border-top: 1px solid var(--line); }
+      .section-head { grid-template-columns: 1fr; gap: 20px; }
+      .pillars { grid-template-columns: 1fr; }
+      .earlier { grid-template-columns: 1fr 1fr; }
+      .nav ul { display: none; }
+      section.block { padding-top: 72px; }
+    }
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      .wrap { padding: 0 20px; }
+      .stats li { padding: 20px; }
+      .stats strong { font-size: 28px; }
+      .creds, .personal, .earlier { grid-template-columns: 1fr; }
+      details ul { columns: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn { transition: none; }
+    }
 
-blockquote {
-  font-size: 11px;
-  font-family: "Lato", Helvetica, Arial, sans-serif;
-  font-weight: 400;
-  font-style: italic;
-  margin: 10px 25px; }
+    /* ---------- Print ---------- */
+    @media print {
+      @page { size: A4; margin: 16mm; }
+      body { background: #fff; font-size: 11pt; }
+      .nav, .actions, .contact { display: none; }
+      .hero { background: none; color: var(--ink); padding: 0 0 16px; }
+      .hero .lede { color: var(--text); }
+      .portrait { width: 96px; height: 96px; box-shadow: none; }
+      .stats { margin-top: 0; }
+      .stats ul { box-shadow: none; }
+      section.block { padding-top: 28px; }
+      .pillar, .role, .creds li { break-inside: avoid; }
+      details ul { display: block; }
+    }
+  </style>
+</head>
+<body>
 
-em {
-  color: #999; }
+  <nav class="nav" aria-label="Primary">
+    <div class="wrap">
+      <a class="mark" href="#top">Magnus Lööf</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+      </ul>
+    </div>
+  </nav>
 
-ul {
-  margin: 10px 0 0;
-  -webkit-padding-start: 25px; }
-  ul li {
-    padding-left: 10px; }
-  ul.minimal {
-    list-style: none;
-    padding: 0; }
-    ul.minimal li {
-      margin-bottom: 3px;
-      padding-left: 0; }
-  ul.two-column {
-    -webkit-column-count: 2;
-    -webkit-column-gap: 28px;
-    -moz-column-count: 2;
-         column-count: 2;
-    -moz-column-gap: 28px;
-         column-gap: 28px; }
-    ul.two-column li {
-      padding-left: 0; }
+  <header class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Technology leader · Security architect</p>
+        <h1>Magnus Lööf</h1>
+        <p class="lede">
+          Co-founder and Chairman of the Board of Basalt AB. Building organisations and
+          high-assurance systems with security designed in from the start.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/magnusloof/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            Connect on LinkedIn
+          </a>
+          <a class="btn btn-ghost" href="#experience">View experience</a>
+        </div>
+      </div>
+      <img class="portrait" src="malo.jpg" alt="Portrait of Magnus Lööf" width="220" height="220">
+    </div>
+  </header>
 
-@page {
-  size: A4; }
+  <main>
+    <div class="wrap stats" aria-label="Highlights">
+      <ul>
+        <li><strong>2009</strong><span>Co-founded Basalt AB</span></li>
+        <li><strong>~70</strong><span>Employees at Basalt</span></li>
+        <li><strong>~80 MSEK</strong><span>Annual turnover</span></li>
+        <li><strong>30+ yrs</strong><span>In technology</span></li>
+      </ul>
+    </div>
 
-.container {
-  padding-top: 20px; }
+    <section class="block" id="about">
+      <div class="wrap section-head">
+        <h2>About</h2>
+        <div class="prose">
+          <p class="statement">
+            An entrepreneur and technologist who turns technology into business value,
+            with a lasting focus on how to build systems with assured, high IT security.
+          </p>
+          <p>
+            Magnus has co-founded and led two technology companies. As Chairman of Basalt AB
+            he leads strategic planning and board work, with a focus on sustainable growth and cash flow.
+            As a security architect he has been technical lead for high-assurance work in the Swedish defence sector,
+            including the IT security architecture for the Swedish Defence Materiel Administration (FMV).
+          </p>
+          <p>
+            Colleagues describe him as driven, focused and competent. He pays close attention to detail
+            and to how work actually gets done.
+          </p>
+        </div>
+      </div>
+    </section>
 
-.keyline {
-  width: 45px;
-  margin: 8px 0 10px;
-  border-top: 1px solid #56817A; }
+    <section class="block" id="expertise">
+      <div class="wrap section-head">
+        <h2>Expertise</h2>
+        <div class="pillars">
+          <article class="pillar">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div>
+            <h3>Leadership &amp; governance</h3>
+            <p>Board leadership, strategic planning and building a specialist company from founding to scale.</p>
+            <ul class="tags"><li>Board work</li><li>Strategy</li><li>Growth</li><li>Entrepreneurship</li></ul>
+          </article>
+          <article class="pillar">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Security architecture</h3>
+            <p>High-assurance systems for defence and government, cryptosystems, and security from design through operations.</p>
+            <ul class="tags"><li>Defence</li><li>Cryptography</li><li>Red teaming</li><li>Monitoring &amp; IDS</li></ul>
+          </article>
+          <article class="pillar">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a3.5 3.5 0 0 1-.5 8.5H7z"/></svg></div>
+            <h3>Cloud &amp; engineering</h3>
+            <p>Secure private and hybrid cloud platforms, with DevOps, test-driven infrastructure and quality built in.</p>
+            <ul class="tags"><li>OpenStack</li><li>Hybrid cloud</li><li>DevOps</li><li>Scrum</li><li>Python</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
-.pull-left {
-  float: left; }
+    <section class="block" id="experience">
+      <div class="wrap section-head">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li class="role current">
+            <div class="when">2009 — Present</div>
+            <h3>Co-founder &amp; Chairman of the Board</h3>
+            <p class="org"><a href="https://www.basalt.se" target="_blank" rel="noopener">Basalt AB</a></p>
+            <p>
+              Founded Basalt in 2009 with three partners and has chaired the board since.
+              During his tenure Basalt has grown to about 70 employees and around 80 MSEK in annual turnover.
+              His attention to detail and to work processes produced an efficient, successful strategic planning process.
+            </p>
+            <ul>
+              <li>Leads strategic planning and runs the board's processes</li>
+              <li>Focuses the company on growth and cash flow</li>
+            </ul>
+          </li>
+          <li class="role current">
+            <div class="when">2009 — Present</div>
+            <h3>IT Security Architect</h3>
+            <p class="org"><a href="https://www.basalt.se" target="_blank" rel="noopener">Basalt AB</a></p>
+            <ul>
+              <li>Technical lead for the research project BEANS, a highly secure on-premise cloud platform</li>
+              <li>Develops and maintains the IT security architecture for the Swedish Defence Materiel Administration</li>
+              <li>Technical lead for a programme with more than 50 participants</li>
+            </ul>
+          </li>
+          <li class="role">
+            <div class="when">2000 — 2009</div>
+            <h3>Founder &amp; IT Consultant</h3>
+            <p class="org">Advisec AB</p>
+            <p>
+              Founded Advisec and, with a partner, grew it into a specialist firm for e-mail, directory,
+              identity and operations management services.
+            </p>
+            <ul>
+              <li>Enterprise e-mail for large organisations in international settings</li>
+              <li>Instructor and trainer in Microsoft technologies</li>
+              <li>Java development</li>
+            </ul>
+          </li>
+          <li class="role">
+            <div class="when">1995 — 2000</div>
+            <h3>Early career</h3>
+            <div class="earlier">
+              <div><b>Xtreme Data</b><span>IT Consultant · 1997–2000</span></div>
+              <div><b>Unisys AB</b><span>IT Consultant · 1996–1997</span></div>
+              <div><b>Microsoft AB</b><span>Customer Service · 1995–1996</span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-.pull-right {
-  float: right; }
+    <section class="block" id="credentials">
+      <div class="wrap section-head">
+        <h2>Credentials</h2>
+        <div>
+          <ul class="creds">
+            <li><b>Totalförsvarets Tekniska Skola, Swedish Defence</b><span>Cryptosystem training: MGEI, MGB and crypto system administration · 2007–2010</span></li>
+            <li><b>Black Hat, Las Vegas</b><span>Red Team Training and Black Hat Briefings · 2013</span></li>
+            <li><b>Certified ScrumMaster</b><span>Citerus, trained by Ken Schwaber · 2008</span></li>
+            <li><b>Stockholm University</b><span>Business Administration, Stockholm Business School; Mathematics</span></li>
+          </ul>
+          <details>
+            <summary>Further training &amp; education</summary>
+            <ul>
+              <li>Microsoft Ignite, Chicago 2015</li>
+              <li>Microsoft IT Forum, Barcelona 2005, 2006, 2008</li>
+              <li>Microsoft IT Forum, Copenhagen 2002–2004</li>
+              <li>Active Directory Security, 2004</li>
+              <li>C# Development, Jönsson &amp; Lepp, 2002</li>
+              <li>Project Management, Learning Tree, 1997</li>
+              <li>Strategic Presentations, Dale Carnegie, 1997</li>
+              <li>Customer Services, Mercuri, 1995</li>
+              <li>Upplands-Bro Gymnasium, Natural Sciences, 1991–1994</li>
+              <li>Mount Mansfield Union High School, Vermont, senior year, 1992–1993</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
 
-.clearfix:after {
-  content: "";
-  display: table;
-  clear: both; }
+    <section class="block" id="personal">
+      <div class="wrap section-head">
+        <h2>Beyond work</h2>
+        <div class="personal">
+          <div>
+            <h3>Languages</h3>
+            <ul class="langs">
+              <li>Swedish <span>Native</span></li>
+              <li>English <span>Fluent</span></li>
+              <li>Spanish <span>Conversational</span></li>
+              <li>French <span>Basic</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Interests</h3>
+            <ul class="tags">
+              <li>Family</li><li>Sailing</li><li>Skiing</li><li>Hunting</li>
+              <li>Cooking</li><li>Mathematics</li><li>Physics</li><li>Cryptography</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-.profile-pic {
-  margin-top: -5px;
-  margin-right: 18px; }
-  .profile-pic img {
-    height: 52px;
-    width: 52px;
-    border-radius: 50%;
-    border: 2px solid #56817A; }
-
-.summary {
-  margin: 5px 0 5px; }
-
-/* Layouts */
-.page {
-  background: white;
-  width: 612px;
-  min-height: 792px;
-  display: block;
-  margin: 0 auto;
-  border-top: 10px solid #56817A;
-  padding: 36px 22px 30px 34px;
-  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.5); }
-  .page:after {
-    content: "";
-    display: table;
-    clear: both; }
-
-.left-column {
-  float: left;
-  width: 160px;
-  margin-right: 20px;
-  word-wrap: break-word; }
-
-.right-column {
-  width: auto;
-  overflow: hidden; }
-
-.item {
-  margin-bottom: 15px; }
-  .item:last-child {
-    margin-bottom: 0; }
-
-@media print {
-  body {
-    margin: 0; }
-  .page {
-    width: 100%;
-    height: 100%;
-    margin: 0;
-    padding: 36px 0 30px;
-    box-shadow: none; }
-    .page .resume-header,
-    .page .resume-content {
-      padding: 0 22px 0 34px; }
-  .container {
-    page-break-inside: avoid; }
-  .work-container .item {
-    page-break-inside: avoid; }
-  .fa-external-link {
-    display: none; } }
-
-/* Components */
-.info-tag-container {
-  margin-bottom: 5px; }
-  .info-tag-container .fa {
-    font-size: 14px;
-    width: 12px;
-    margin-right: 5px;
-    text-align: center;
-    vertical-align: middle; }
-    .info-tag-container .fa.fa-map-marker {
-      font-size: 16px; }
-    .info-tag-container .fa.fa-mobile {
-      font-size: 18px; }
-    .info-tag-container .fa.fa-envelope-o {
-      font-size: 12px; }
-    .info-tag-container .fa.fa-desktop {
-      font-size: 11px; }
-    .info-tag-container .fa.fa-external-link {
-      width: auto;
-      font-size: inherit;
-      vertical-align: text-top; }
-  .info-tag-container .info-text {
-    font-size: 9px;
-    display: inline-block;
-    vertical-align: middle;
-    width: 139px; }
-
-.references-container .fa {
-  font-size: 14px; }
-
-	</style>
-	</head>
-	<body>
-		<main id="resume" class="page">
-			<header class="resume-header clearfix">
-			    <div class="profile-header pull-left">
-			        <h1>Magnus Lööf</h1>
-			        <h2>IT Security Architect and Chairman of the board</h2>
-			    </div>
-			    <div class="profile-pic pull-right">
-			        <img src="malo.jpg" alt="profile-pic">
-			    </div>
-			</header>
-			<div class="resume-content">
-				<aside class="left-column">
-					<div class="container about-container">
-					    <div class="title">
-					        <h3>About</h3>
-					        <div class="keyline"></div>
-					    </div>
-					
-					
-					
-					
-					                        <div class="info-tag-container">
-					                            <i class="fa fa-linkedin-square"></i>
-					                        
-					                                <h6 class="info-text">
-					                                    <a href="https://www.linkedin.com/in/magnusloof/" target="_blank">
-					                                        in/magnusloof <i class="fa fa-external-link" aria-hidden="true"></i>
-					                                    </a>
-					                                </h6>
-					                        </div></section>
-					    <div class="skills-container">
-					            <section class="container">
-					                    <div class="title">
-					                        <h3>Processes and workflow</h3>
-					                        <div class="keyline"></div>
-					                    </div>                    <ul class="minimal">
-					                            <li><h6>DevOps</h6></li>
-					                            <li><h6>Quality Assurance</h6></li>
-					                            <li><h6>Requirements Management</h6></li>
-					                            <li><h6>Testdriven Infrastructure</h6></li>
-					                            <li><h6>Scrum</h6></li>
-					                    </ul>
-					            </section>
-					            <section class="container">
-					                    <div class="title">
-					                        <h3>Cloud Technology</h3>
-					                        <div class="keyline"></div>
-					                    </div>                    <ul class="minimal">
-					                            <li><h6>OpenStack</h6></li>
-					                            <li><h6>Hyper-v</h6></li>
-					                            <li><h6>VMWare</h6></li>
-					                            <li><h6>XEN</h6></li>
-					                            <li><h6>KVM</h6></li>
-					                            <li><h6>Private / Hybrid Clouds</h6></li>
-					                    </ul>
-					            </section>
-					            <section class="container">
-					                    <div class="title">
-					                        <h3>Operating Systems</h3>
-					                        <div class="keyline"></div>
-					                    </div>                    <ul class="minimal">
-					                            <li><h6>Windows</h6></li>
-					                            <li><h6>Linux</h6></li>
-					                            <li><h6>OS X</h6></li>
-					                    </ul>
-					            </section>
-					            <section class="container">
-					                    <div class="title">
-					                        <h3>Security Tools</h3>
-					                        <div class="keyline"></div>
-					                    </div>                    <ul class="minimal">
-					                            <li><h6>Nessus</h6></li>
-					                            <li><h6>Metasploit</h6></li>
-					                            <li><h6>Snort</h6></li>
-					                            <li><h6>OSSEC</h6></li>
-					                            <li><h6>Squid</h6></li>
-					                            <li><h6>Apache Traffic Server</h6></li>
-					                            <li><h6>Elastic Logstash</h6></li>
-					                    </ul>
-					            </section>
-					            <section class="container">
-					                    <div class="title">
-					                        <h3>Programming Languages</h3>
-					                        <div class="keyline"></div>
-					                    </div>                    <ul class="minimal">
-					                            <li><h6>Python</h6></li>
-					                            <li><h6>C#</h6></li>
-					                            <li><h6>JavaScript</h6></li>
-					                            <li><h6>Ruby</h6></li>
-					                            <li><h6>Java</h6></li>
-					                    </ul>
-					            </section>
-					    </div>
-					    <div class="container languages-container">
-					        <div class="title">
-					            <h3>Languages</h3>
-					            <div class="keyline"></div>
-					        </div>
-					        <ul class="minimal">
-					                <li>
-					                    <h6>Swedish <em>(Native)</em></h6>
-					                </li>
-					                <li>
-					                    <h6>English <em>(Fluent)</em></h6>
-					                </li>
-					                <li>
-					                    <h6>French <em>(High school level)</em></h6>
-					                </li>
-					                <li>
-					                    <h6>Spanish <em>(Conversational)</em></h6>
-					                </li>
-					        </ul>
-					    </div>
-					    <div class="container interests-container">
-					        <div class="title">
-					            <h3>Interests</h3>
-					            <div class="keyline"></div>
-					        </div>
-					            <section class="item">
-					                    <ul class="minimal">
-					                            <li>Hunting</li>
-					                            <li>Sailing</li>
-					                            <li>Mathematics</li>
-					                            <li>Physics</li>
-					                            <li>Cryptography</li>
-					                            <li>Family</li>
-					                            <li>Cooking</li>
-					                            <li>Skiing</li>
-					                    </ul>
-					            </section>
-					    </div>
-				</aside>
-				<div class="right-column">
-					        <div class="container summary-container">
-					            <div class="title">
-					                <h3>Summary</h3>
-					                <div class="keyline"></div>
-					            </div>            <p class="summary">
-					                Magnus is an entrepreneur and specialist driven by a desire to transform technology into business value. He is very well rounded with expertise skills in all major operating systems. Focus on IT Security. Magnus has strong interest in the question on how to produce systems with assured high IT security. Colleagues see Magnus as driven, focused and competent.
-					            </p>
-					        </div>
-					<div class="container work-container">
-					    <div class="title">
-					        <h3>Experience</h3>
-					        <div class="keyline"></div>
-					    </div>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        <a href="http://www.basalt.se" target="_blank">
-					                            Basalt AB <i class="fa fa-external-link" aria-hidden="true"></i>
-					                        </a>
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">08/2009</span>
-					                        <span class="endDate"> - Present</span>
-					                </h5>
-					            </div>
-					            <h4>IT Security Architect</h4>
-					
-					
-					            <ul>
-					                <li>Technical Lead for research project BEANS, a highly secure on-premise cloud platform</li>
-					                <li>Develop and maintain an IT Security Architecture for the Swedish Defence Materiel Administration</li>
-					                <li>Act as Technical Lead for project with more than 50 participants</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        <a href="http://www.basalt.se" target="_blank">
-					                            Basalt AB <i class="fa fa-external-link" aria-hidden="true"></i>
-					                        </a>
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">08/2009</span>
-					                        <span class="endDate"> - Present</span>
-					                </h5>
-					            </div>
-					            <h4>Chairman of the Board</h4>
-					
-					            <p class="summary">Together with 3 partners, Magnus founded Basalt in 2009. Since inception, Magnus has acted as Chairman of the Board. During his tenure, Basalt has grown to ~70 employees and turns over approximately 80 MSEK annually. Magnus attention to detail and focus on work processes has led to an efficient and successful strategic planning process.</p>
-					
-					            <ul>
-					                <li>Lead strategic planning and organize board processes</li>
-					                <li>Focus on growth and cash flow</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        <a href="http://www.advisec.se" target="_blank">
-					                            Advisec AB <i class="fa fa-external-link" aria-hidden="true"></i>
-					                        </a>
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/2000</span>
-					                        <span class="endDate"> - 08/2009</span>
-					                </h5>
-					            </div>
-					            <h4>IT Consultant</h4>
-					
-					            <p class="summary">Magnus founded Advisec, and together with a partner developed it into a specialist bureau centered around e-mail, catalog, identity and operations management services.</p>
-					
-					            <ul>
-					                <li>Enterprise email for large organizations in international settings</li>
-					                <li>Instructor / Trainer in Microsoft technologies</li>
-					                <li>Java programming</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        <a href="http://www.xtremedata.se" target="_blank">
-					                            Xtreme Data <i class="fa fa-external-link" aria-hidden="true"></i>
-					                        </a>
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/1997</span>
-					                        <span class="endDate"> - 01/2000</span>
-					                </h5>
-					            </div>
-					            <h4>IT Consultant</h4>
-					
-					
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        <a href="http://www.unisys.se" target="_blank">
-					                            Unisys AB <i class="fa fa-external-link" aria-hidden="true"></i>
-					                        </a>
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/1996</span>
-					                        <span class="endDate"> - 01/1997</span>
-					                </h5>
-					            </div>
-					            <h4>IT Consultant</h4>
-					
-					
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        <a href="http://www.microsoft.se" target="_blank">
-					                            Microsoft AB <i class="fa fa-external-link" aria-hidden="true"></i>
-					                        </a>
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/1995</span>
-					                        <span class="endDate"> - 01/1996</span>
-					                </h5>
-					            </div>
-					            <h4>Customer Service Representative</h4>
-					
-					
-					        </section>
-					</div>
-					<div class="container education-container">
-					    <div class="title">
-					        <h3>Education</h3>
-					        <div class="keyline"></div>
-					    </div>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Microsoft
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/2002</span>
-					                        <span class="endDate"> - 01/2015</span>
-					                </h5>
-					            </div>
-					            <h4>Conference Professional Training</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Ignite Chicago 2015</li>
-					                <li>IT Forum Barcelona 2008</li>
-					                <li>IT Forum Barcelona 2006</li>
-					                <li>IT Forum Barcelona 2005</li>
-					                <li>Active Directory Security 2004</li>
-					                <li>IT Forum Copenhagen 2004</li>
-					                <li>IT Forum Copenhagen 2003</li>
-					                <li>IT Forum Copenhagen 2002</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Black Hat, Las Vegas
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/2013</span>
-					                        <span class="endDate"> - 01/2013</span>
-					                </h5>
-					            </div>
-					            <h4>Professional Training</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Red Team Training</li>
-					                <li>BlackHat Briefings</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Totalförsvarets Tekniska Skola, Swedish Defence
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/2007</span>
-					                        <span class="endDate"> - 01/2010</span>
-					                </h5>
-					            </div>
-					            <h4>Professional Training</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Signalskydd Systemadministratör / System administration Crypto 2007</li>
-					                <li>MGEI / Cryptosystem 2008</li>
-					                <li>MGB / Cryptosystem 2010</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Citerus
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/2008</span>
-					                        <span class="endDate"> - 01/2008</span>
-					                </h5>
-					            </div>
-					            <h4>Professional Training</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Certified Scrum Master (Ken Schwaber)</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Stockholm University
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/2004</span>
-					                        <span class="endDate"> - 01/2004</span>
-					                </h5>
-					            </div>
-					            <h4>Part time Department of Mathematics</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Mathematics Orientation Overview 5p</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Jönsson &amp; Lepp
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/2002</span>
-					                        <span class="endDate"> - 01/2002</span>
-					                </h5>
-					            </div>
-					            <h4>Professional Training</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>C# Development</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Learning Tree
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/1997</span>
-					                        <span class="endDate"> - 01/1997</span>
-					                </h5>
-					            </div>
-					            <h4>Professional Training</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Project Management</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Dale Carnegie
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/1997</span>
-					                        <span class="endDate"> - 01/1997</span>
-					                </h5>
-					            </div>
-					            <h4>Professional Training</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Strategic Presentations</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Stockholm University
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/1996</span>
-					                        <span class="endDate"> - 01/1996</span>
-					                </h5>
-					            </div>
-					            <h4>Part time Stockholm Business School</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Business Administration 30p</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Mercuri Personal
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">01/1995</span>
-					                        <span class="endDate"> - 01/1995</span>
-					                </h5>
-					            </div>
-					            <h4>Professional Training</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Customer Services</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Upplands-Bro Gymnasium
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">08/1991</span>
-					                        <span class="endDate"> - 06/1994</span>
-					                </h5>
-					            </div>
-					            <h4>Full time High School</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Natural Sciences track</li>
-					            </ul>
-					        </section>
-					        <section class="item">
-					            <div class="section-header clearfix">
-					                <h3 class="bold pull-left">
-					                        Mount Mansfield Union High, VT
-					                </h3>
-					                <h5 class="italic pull-right">
-					                        <span class="startDate">08/1992</span>
-					                        <span class="endDate"> - 06/1993</span>
-					                </h5>
-					            </div>
-					            <h4>Full time High School</h4>
-					
-					
-					            <ul class="two-column">
-					                <li>Senior Year</li>
-					            </ul>
-					        </section>
-					</div>
-				</div>
-			</div>
-		</main>
-	</body>
+  <footer class="contact">
+    <div class="wrap">
+      <h2>Interested in board work, security architecture or building something together?</h2>
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/magnusloof/" target="_blank" rel="noopener">Get in touch</a>
+      <small>© <span id="y">2026</span> Magnus Lööf · magnusloof.se</small>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
 </html>
